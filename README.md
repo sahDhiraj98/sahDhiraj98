@@ -13,15 +13,6 @@ I believe in writing code that’s **clean, modular, and meaningful** — not ju
 
 ---
 
-### 🧠 What I’m Working On
-
-- 🔹 Building robust **web applications** using Python, Django, and MySQL  
-- 🔹 Exploring **data automation** and **AI integration** in backend systems  
-- 🔹 Refining my knowledge of **software engineering principles**  
-- 🔹 Actively contributing to **college projects** and open-source learning  
-
----
-
 ### ⚙️ Tech Stack
 
 <p align="center">
@@ -93,11 +84,11 @@ Automates secure file backup to cloud storage with encryption.
 ### 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dhiraj-sah" target="_blank">
+  <a href="https://www.linkedin.com/in/dhiraj-sah-266527265/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Dhiraj%20Sah-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:dhirajsah@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-dhirajsah@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-sahdhiraj192@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/dhirajsah">
     <img src="https://img.shields.io/badge/GitHub-dhirajsah-171515?style=for-the-badge&logo=github&logoColor=white" />
